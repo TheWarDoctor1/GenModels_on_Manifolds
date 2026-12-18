@@ -1,0 +1,22 @@
+data:
+  root: ./data
+
+synthetic:
+  - circle
+  - sphere
+  - torus
+  - tube
+  - swiss_roll
+  - two_moons
+  - gaussian_blobs
+  - spaghetti_lines
+  - square_mixture
+
+image:
+  - MNIST
+  - FashionMNIST
+  - CIFAR10
+  - CIFAR100
+  - SVHN
+  - Flowers102
+  - AFHQ
